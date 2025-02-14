@@ -7,7 +7,7 @@ To begin, create a new branch off of master.  You can name the branch whatever y
 
 1. Create a branch with a name something like merge-conflict-activity-one  
 
-    ```
+    ```jjjjjjjjjjjjjjjjjjjjjj
     git checkout -b merge-conflict-activity-1
     ```  
 

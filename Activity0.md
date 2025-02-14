@@ -13,7 +13,7 @@ To begin, you need to clone the repository.  There are many ways to do this, inc
 *   Use a popular tool like GitKraken, VSCode with GitLens, or Visual Studio
 *   Use the command line to simply run commands on your directory.
 
-This guide provides instructions to complete the activity using the command line.
+This guide provides instructions to complete the activity jjjjjjjjjjjjjjjjjjjjjjjusing the command line.
 
 1. Make sure you have GIT installed on your local machine.  If you do not have Git installed, you can easily do so.
 

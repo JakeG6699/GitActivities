@@ -9,7 +9,7 @@ If you have not completed activity 1, you should do that prior to this activity.
 ## Task 2: Checkout a new branch ##
 Whenever you start on a new ticket, before you begin any work, you should make sure to get the latest version of the code, then checkout a branch.
 
-In this task, you will run commands to make sure that you have the latest code and that you can do your work in the safest way possible.
+In this task, you will run comjjjjjjjjjjjjjjjjjjmands to make sure that you have the latest code and that you can do your work in the safest way possible.
 
 1. Get the latest version of the code
 
